@@ -1,16 +1,31 @@
-# ai_exam_prep
+# 📚 AI Exam Prep – Flutter App using Gemini API & Firebase
 
-A new Flutter project.
+An intelligent exam preparation app built with **Flutter**, where **teachers upload materials and topics**, and **students can choose their learning level (Beginner, Intermediate, Advanced)** to generate AI-powered MCQs. Students get instant evaluation and a downloadable **PDF result** showing right and wrong answers in **green** and **red** respectively.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
 
-A few resources to get you started if this is your first Flutter project:
+- 🧑‍🏫 **Teacher Dashboard**: Upload materials, notes, and topics  
+- 🎓 **Student Dashboard**: Select topics and difficulty level (Beginner, Intermediate, Advanced)  
+- 🤖 **AI-Powered MCQ Generation** using Gemini API  
+- ✅ **MCQ Practice Mode** with instant result feedback  
+- 📄 **PDF Result Generation**: Right answers in green ✅, wrong in red ❌  
+- 🔐 **User Authentication** (Email/Google) via Firebase Auth  
+- ☁️ **Cloud Firestore** for storing users, topics, questions, and answers  
+- 📊 **Progress Tracking**  
+- 🔔 **Push Notifications** (optional via Firebase Cloud Messaging)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Tech Stack
+
+| Layer      | Technology              |
+|------------|--------------------------|
+| Frontend   | Flutter (Dart)           |
+| AI Engine  | Gemini API (Google GenAI)|
+| Backend    | Firebase (Auth, Firestore, Storage, FCM) |
+| PDF Export | `pdf` Flutter package or equivalent |
+
+---
+
